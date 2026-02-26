@@ -1,0 +1,41 @@
+### Register User
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Chandu",
+  "email": "chandu@tester.com",
+  "password": "pwd123"
+}
+
+
+
+### Login User
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "chandu@tester.com",
+  "password": "pwd123"
+}
+
+
+### Login User
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "chandu1234@gmail.com",
+  "password": "Chandu@1234"
+}
+
+
+
+### GET EVENTS
+GET http://localhost:5000/api/events
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4MWVlZGE4NDI0MDExY2Y4NTViNSIsImlhdCI6MTc3MTkzMTczNywiZXhwIjoxNzcyNTM2NTM3fQ.Lw-l57UURpu6PpH-KsHOmxKUSykvWVVgfr9Xz05JgC4
+
+### Register Event
+POST http://localhost:5000/api/events/register/699d87ad9b642bc3b96d7fbf
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OWQ4MWVlZGE4NDI0MDExY2Y4NTViNSIsImlhdCI6MTc3MTkzMTczNywiZXhwIjoxNzcyNTM2NTM3fQ.Lw-l57UURpu6PpH-KsHOmxKUSykvWVVgfr9Xz05JgC4
+
